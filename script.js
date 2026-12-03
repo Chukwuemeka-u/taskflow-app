@@ -17,6 +17,9 @@ let tasks = [
     }
 ];
 let currentFilter = "all";
+function saveTasks() {
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+}
 
 // Display tasks
 function displayTasks() {

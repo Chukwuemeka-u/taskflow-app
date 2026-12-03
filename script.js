@@ -4,19 +4,10 @@ const taskInput = document.getElementById("taskInput");
 const taskList = document.getElementById("taskList");
 
 // Store tasks
-let tasks = [
-    {
-        id: 1,
-        title: "Learn JavaScript",
-        completed: false
-    },
-    {
-        id: 2,
-        title: "Build a website",
-        completed: true
-    }
-];
+let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
 let currentFilter = "all";
+
 function saveTasks() {
     localStorage.setItem("tasks", JSON.stringify(tasks));
 }
@@ -46,6 +37,8 @@ filteredTasks.forEach(function(task) {
 
         checkbox.addEventListener("change", function() {
             task.completed = checkbox.checked;
+            saveTasks();
+            displayTasks();
         });
 
         const span = document.createElement("span");
@@ -58,6 +51,7 @@ editButton.addEventListener("click", function() {
 
     if (updatedTitle !== null && updatedTitle.trim() !== "") {
         task.title = updatedTitle.trim();
+        saveTasks();
         displayTasks();
     }
 });
@@ -68,7 +62,7 @@ deleteButton.addEventListener("click", function() {
     tasks = tasks.filter(function(item) {
         return item.id !== task.id;
     });
-
+    saveTasks();
     displayTasks();
 });
 
@@ -98,6 +92,7 @@ taskForm.addEventListener("submit", function(event) {
 };
 
 tasks.push(newTask);
+saveTasks();
 
     displayTasks();
 

@@ -105,6 +105,9 @@ const filterButtons = document.querySelectorAll(".task-filters button");
 filterButtons.forEach(function(button) {
     button.addEventListener("click", function() {
         currentFilter = button.dataset.filter;
-        displayTasks();
+
+alert("Selected filter: " + currentFilter);
+
+displayTasks();
     });
 });

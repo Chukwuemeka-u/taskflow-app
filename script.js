@@ -34,9 +34,20 @@ function displayTasks() {
 
         const span = document.createElement("span");
         span.textContent = task.title;
+        const deleteButton = document.createElement("button");
+deleteButton.textContent = "Delete";
+
+deleteButton.addEventListener("click", function() {
+    tasks = tasks.filter(function(item) {
+        return item.id !== task.id;
+    });
+
+    displayTasks();
+});
 
         li.appendChild(checkbox);
         li.appendChild(span);
+        li.appendChild(deleteButton);
 
         taskList.appendChild(li);
     });

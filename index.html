@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskFlow - A simple and responsive task management application.">
+<title>TaskFlow | Task Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>TaskFlow</h1>
+    <p>Organise your day. Get things done.</p>
+</header>
+<main>
+    <section class="task-input">
+        <h2>Add a New Task</h2>
+        <form id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a task..."
+                required
+            >
+            <button type="submit">Add Task</button>
+        </form>
+    </section>
+    <section class="task-list">
+        <h2>My Tasks</h2>
+        <div class="task-filters">
+            <button data-filter="all">All</button>
+            <button data-filter="pending">Pending</button>
+            <button data-filter="completed">Completed</button>
+        </div>
+        <ul id="taskList"></ul>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2026 TaskFlow. Built by Chukwuemeka.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -34,6 +34,17 @@ function displayTasks() {
 
         const span = document.createElement("span");
         span.textContent = task.title;
+        const editButton = document.createElement("button");
+editButton.textContent = "Edit";
+
+editButton.addEventListener("click", function() {
+    const updatedTitle = prompt("Edit your task:", task.title);
+
+    if (updatedTitle !== null && updatedTitle.trim() !== "") {
+        task.title = updatedTitle.trim();
+        displayTasks();
+    }
+});
         const deleteButton = document.createElement("button");
 deleteButton.textContent = "Delete";
 
@@ -47,6 +58,7 @@ deleteButton.addEventListener("click", function() {
 
         li.appendChild(checkbox);
         li.appendChild(span);
+        li.appendChild(editButton);
         li.appendChild(deleteButton);
 
         taskList.appendChild(li);

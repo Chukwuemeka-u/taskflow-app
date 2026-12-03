@@ -4,7 +4,18 @@ const taskInput = document.getElementById("taskInput");
 const taskList = document.getElementById("taskList");
 
 // Store tasks
-let tasks = [];
+let tasks = [
+    {
+        id: 1,
+        title: "Learn JavaScript",
+        completed: false
+    },
+    {
+        id: 2,
+        title: "Build a website",
+        completed: true
+    }
+];
 
 // Display tasks
 function displayTasks() {
@@ -13,7 +24,7 @@ function displayTasks() {
     tasks.forEach(function(task) {
         const li = document.createElement("li");
 
-        li.textContent = task;
+        li.textContent = task.title;
 
         taskList.appendChild(li);
     });
@@ -29,7 +40,13 @@ taskForm.addEventListener("submit", function(event) {
         return;
     }
 
-    tasks.push(task);
+    const newTask = {
+    id: Date.now(),
+    title: task,
+    completed: false
+};
+
+tasks.push(newTask);
 
     displayTasks();
 

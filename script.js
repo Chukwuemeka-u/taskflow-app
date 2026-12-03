@@ -106,8 +106,6 @@ filterButtons.forEach(function(button) {
     button.addEventListener("click", function() {
         currentFilter = button.dataset.filter;
 
-alert("Selected filter: " + currentFilter);
-
 displayTasks();
     });
 });

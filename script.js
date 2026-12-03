@@ -16,12 +16,25 @@ let tasks = [
         completed: true
     }
 ];
+let currentFilter = "all";
 
 // Display tasks
 function displayTasks() {
     taskList.innerHTML = "";
 
-    tasks.forEach(function(task) {
+    const filteredTasks = tasks.filter(function(task) {
+    if (currentFilter === "pending") {
+        return task.completed === false;
+    }
+
+    if (currentFilter === "completed") {
+        return task.completed === true;
+    }
+
+    return true;
+});
+
+filteredTasks.forEach(function(task) {
         const li = document.createElement("li");
 
         const checkbox = document.createElement("input");
@@ -86,4 +99,12 @@ tasks.push(newTask);
     displayTasks();
 
     taskInput.value = "";
+});
+const filterButtons = document.querySelectorAll(".task-filters button");
+
+filterButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        currentFilter = button.dataset.filter;
+        displayTasks();
+    });
 });

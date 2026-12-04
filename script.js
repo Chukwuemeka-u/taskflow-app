@@ -133,7 +133,13 @@ filterButtons.forEach(function(button) {
     button.addEventListener("click", function() {
         currentFilter = button.dataset.filter;
 
-displayTasks();
+        filterButtons.forEach(function(btn) {
+            btn.classList.remove("active-filter");
+        });
+
+        button.classList.add("active-filter");
+
+        displayTasks();
     });
 });
 displayTasks();

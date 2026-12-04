@@ -48,8 +48,6 @@ if (task.completed) {
             displayTasks();
         });
 
-        const span = document.createElement("span");
-        span.textContent = task.title;
         const editButton = document.createElement("button");
 editButton.textContent = "Edit";
 

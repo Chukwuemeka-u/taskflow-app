@@ -107,3 +107,4 @@ filterButtons.forEach(function(button) {
 displayTasks();
     });
 });
+displayTasks();

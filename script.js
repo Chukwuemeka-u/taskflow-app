@@ -3,6 +3,10 @@ const taskForm = document.getElementById("taskForm");
 const taskInput = document.getElementById("taskInput");
 const taskList = document.getElementById("taskList");
 
+const totalTasksDisplay = document.getElementById("totalTasks");
+const pendingTasksDisplay = document.getElementById("pendingTasks");
+const completedTasksDisplay = document.getElementById("completedTasks");
+
 // Store tasks
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
@@ -11,10 +15,26 @@ let currentFilter = "all";
 function saveTasks() {
     localStorage.setItem("tasks", JSON.stringify(tasks));
 }
+function updateTaskStats() {
+    totalTasksDisplay.textContent = tasks.length;
+
+    const pending = tasks.filter(function(task) {
+        return task.completed === false;
+    }).length;
+
+    const completed = tasks.filter(function(task) {
+        return task.completed === true;
+    }).length;
+
+    pendingTasksDisplay.textContent = pending;
+    completedTasksDisplay.textContent = completed;
+}
 
 // Display tasks
 function displayTasks() {
     taskList.innerHTML = "";
+    updateTaskStats();
+    
     if (tasks.length === 0) {
     taskList.innerHTML = "<li class='empty-message'>No tasks yet. Add a task to get started!</li>";
     return;

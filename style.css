@@ -145,3 +145,10 @@ section {
     text-decoration: line-through;
     opacity: 0.5;
 }
+.empty-message {
+    text-align: center;
+    color: #64748b;
+    padding: 20px;
+    list-style: none;
+    font-style: italic;
+}

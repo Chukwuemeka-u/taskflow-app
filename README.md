@@ -54,10 +54,11 @@ TaskFlow follows a simple three-layer architecture:
 
 See System Architecture for more details.
 
-Screenshots
+## Screenshots
 
-Project screenshots will be added here.
+### TaskFlow Dashboard
 
+![TaskFlow Dashboard](docs/screenshots/IMG_1905.jpeg)
 Installation and Usage
 
 1. Clone the repository:

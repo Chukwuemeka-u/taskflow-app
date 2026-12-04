@@ -15,6 +15,10 @@ function saveTasks() {
 // Display tasks
 function displayTasks() {
     taskList.innerHTML = "";
+    if (tasks.length === 0) {
+    taskList.innerHTML = "<li class='empty-message'>No tasks yet. Add a task to get started!</li>";
+    return;
+}
 
     const filteredTasks = tasks.filter(function(task) {
     if (currentFilter === "pending") {

@@ -1,67 +1,95 @@
-TaskFlow
+TaskFlow – Task Management Application
 
 A responsive task management application built with HTML5, CSS3 and JavaScript.
 
-Overview
+TaskFlow helps users organise their daily activities by creating, managing and tracking tasks through a clean and interactive interface.
 
-TaskFlow is a web-based task management application designed to help users organise, manage and track their daily activities.
+Live Demo
 
-The project focuses on practical frontend development, JavaScript programming and browser-based data persistence.
+View TaskFlow Live
 
-Planned Features
+Features
 
 * Create new tasks.
-* View all tasks.
 * Edit existing tasks.
 * Delete tasks.
 * Mark tasks as completed.
 * Filter tasks by status.
-* Save tasks using Local Storage.
-* Responsive design for mobile and desktop.
+* View total, pending and completed task statistics.
+* Save tasks using browser Local Storage.
+* Display an empty-state message.
+* Responsive design for mobile and desktop devices.
 
-Technology Stack
+Technologies Used
 
 Technology	Purpose
 HTML5	Application structure
 CSS3	Styling and responsive design
-JavaScript	Application logic and interactivity
-Local Storage	Browser-based data persistence
+JavaScript	Application functionality
+Local Storage	Client-side data persistence
+GitHub	Version control
+GitHub Pages	Deployment
 
 Project Structure
 
 taskflow-app/
 │
-├── docs/
-│   ├── architecture.md
-│   └── development-notes.md
-│
 ├── index.html
 ├── style.css
 ├── script.js
-└── README.md
+├── README.md
+│
+└── docs/
+    ├── architecture.md
+    ├── development-notes.md
+    └── screenshots/
 
-Architecture
+System Architecture
 
-The application follows a client-side architecture with three main layers:
+TaskFlow follows a simple three-layer architecture:
 
-1. Presentation Layer
-2. Application Logic Layer
-3. Data Storage Layer
+1. Presentation Layer – HTML and CSS.
+2. Application Logic Layer – JavaScript.
+3. Data Storage Layer – Browser Local Storage.
 
-See Architecture Documentation.
+See System Architecture for more details.
 
-Development Notes
+Screenshots
 
-See Development Notes for technical explanations and project progress.
+Project screenshots will be added here.
 
-Project Status
+Installation and Usage
 
-Currently in development.
+1. Clone the repository:
+
+git clone https://github.com/Chukwuemeka-u/taskflow-app.git
+
+2. Open the project folder.
+3. Open index.html in your browser.
+4. Start creating and managing tasks.
+
+No additional dependencies are required.
+
+Documentation
+
+* System Architecture
+* Development Notes
+
+Future Improvements
+
+Potential improvements include:
+
+* Backend API integration.
+* Database connectivity.
+* User authentication.
+* Cloud-based synchronisation.
 
 Author
 
 Chukwuemeka
 
-⸻
+GitHub: Chukwuemeka-u
 
-This project is being developed as part of a practical Full-Stack Development learning journey.
+License
+
+This project is available for educational and portfolio purposes.

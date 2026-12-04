@@ -260,3 +260,8 @@ section {
 .task-filters button:hover {
     background: #bfdbfe;
 }
+
+.task-filters button.active-filter {
+    background: #2563eb;
+    color: white;
+}
